@@ -24,9 +24,9 @@
 
 ## About
 
-I have a strong interest in software development and data analysis.
+I'm Tanner. I build web applications and analyze data with Python.
 
-I build web applications as a personal hobby and use Python for data processing, analysis, and visualization. Most of my current work is centered on HTML, CSS, JavaScript, React, and Python, with some experience in C++ and Java.
+Most of my current work is centered on HTML, CSS, JavaScript, React, and Python, with some experience in C++ and Java.
 
 I'm still developing my full-stack skills and building my portfolio as I continue learning and refining my work. I consider myself a beginner, so constructive criticism, code reviews, and even pull requests are very much appreciated. :)
 
