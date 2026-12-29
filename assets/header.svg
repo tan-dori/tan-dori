@@ -23,7 +23,7 @@
 
   <text x="450" y="76" text-anchor="middle" class="name">Tanner</text>
   <text x="450" y="116" text-anchor="middle" class="user">@tan-dori</text>
-  <rect x="552" y="100" width="9" height="20" rx="1" class="cursor"/>
+  <rect x="518" y="100" width="9" height="20" rx="1" class="cursor"/>
 
   <line x1="310" y1="139" x2="590" y2="139"
         stroke="#58a6ff" class="sweep" stroke-width="2.5" stroke-linecap="round"
